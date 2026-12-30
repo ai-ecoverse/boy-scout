@@ -1,5 +1,7 @@
 # Boy Scout
 
+![A raccoon in a red neckerchief sweeps a lakeside campsite at dawn](https://raw.githubusercontent.com/ai-ecoverse/boy-scout/main/docs/hero.webp)
+
 [![100% Vibe_Coded](https://img.shields.io/badge/100%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/ai-ecoverse/vibe-coded-badge-action)
 
 **The Boy Scouts of Slopmerica.** Leave the campsite cleaner than you found it.
